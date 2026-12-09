@@ -1,10 +1,10 @@
 {
-  "version": "0.7.3",
+  "version": "0.7.4",
   "base_rev": 1,
   "min_engine": "4.7.2",
-  "pack_url": "https://github.com/e-dcrn/runner-demo/releases/download/v0.7.3-demo/Runner-v0.7.3-demo.pck",
-  "pack_sha256": "a079e2e867a4a227804970d6650f6ca2b9385a508618ac6315a67dd61eab82e1",
-  "pack_size": 915948,
+  "pack_url": "https://github.com/e-dcrn/runner-demo/releases/download/v0.7.4-demo/Runner-v0.7.4-demo.pck",
+  "pack_sha256": "99d52f4639d4a99df775be97dcde86fb7c509ddd47274423c5c389ef0f9db914",
+  "pack_size": 925852,
   "site_url": "https://e-dcrn.github.io/runner-demo/",
-  "notes": "Combinaison secrète de déblocage de session"
+  "notes": "Standardisation textes et menus, lisibilité 3x5 sans accents, plein écran PC"
 }
