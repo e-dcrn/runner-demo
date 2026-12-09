@@ -1,10 +1,10 @@
 {
-  "version": "0.7.1",
+  "version": "0.7.2",
   "base_rev": 1,
   "min_engine": "4.7.2",
-  "pack_url": "https://github.com/e-dcrn/runner-demo/releases/download/v0.7.1-demo/Runner-v0.7.1-demo.pck",
-  "pack_sha256": "987e1c3f648cdaba0a8010e3a74632e7b3423bafda9fb8b7aa7208e1f3214646",
-  "pack_size": 910876,
+  "pack_url": "https://github.com/e-dcrn/runner-demo/releases/download/v0.7.2-demo/Runner-v0.7.2-demo.pck",
+  "pack_sha256": "b1e00f9258e6c1b4bfe1f677ff417d3dc7352ba165765c6908da74f4628f1490",
+  "pack_size": 914508,
   "site_url": "https://e-dcrn.github.io/runner-demo/",
-  "notes": "Mode Online, éditeur de niveaux et explorateur communautaire"
+  "notes": "Correctif éditeur : Échap/P et boutons souris PROP/SAUV/TEST/VÉRIF/MENU"
 }
