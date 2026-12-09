@@ -1,10 +1,10 @@
 {
-  "version": "0.7.2",
+  "version": "0.7.3",
   "base_rev": 1,
   "min_engine": "4.7.2",
-  "pack_url": "https://github.com/e-dcrn/runner-demo/releases/download/v0.7.2-demo/Runner-v0.7.2-demo.pck",
-  "pack_sha256": "b1e00f9258e6c1b4bfe1f677ff417d3dc7352ba165765c6908da74f4628f1490",
-  "pack_size": 914508,
+  "pack_url": "https://github.com/e-dcrn/runner-demo/releases/download/v0.7.3-demo/Runner-v0.7.3-demo.pck",
+  "pack_sha256": "a079e2e867a4a227804970d6650f6ca2b9385a508618ac6315a67dd61eab82e1",
+  "pack_size": 915948,
   "site_url": "https://e-dcrn.github.io/runner-demo/",
-  "notes": "Correctif éditeur : Échap/P et boutons souris PROP/SAUV/TEST/VÉRIF/MENU"
+  "notes": "Combinaison secrète de déblocage de session"
 }
